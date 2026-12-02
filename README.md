@@ -27,10 +27,21 @@ Zugriff auf die API.
 
 | Was | Woher |
 |---|---|
-| **AGIL Zeit API**, erreichbar von Ihrem PC (z. B. `https://zeit-api.ihre-firma.de`) | wird von AGIL Software bzw. Ihrer IT eingerichtet |
-| **API-Schlüssel** (beginnt mit `agk_`) | von Ihrem AGIL-Zeit-Administrator — wie ein Passwort behandeln |
+| **Adresse der AGIL Zeit API**, erreichbar von Ihrem PC | von AGIL Software (siehe unten) |
+| **API-Schlüssel** (beginnt mit `agk_`) | von AGIL Software bzw. Ihrem AGIL-Zeit-Administrator — wie ein Passwort behandeln |
 | **Claude Code** oder die Claude-App mit dem Befehl `claude` | [claude.com](https://claude.com) |
 | Windows 10/11, 64 Bit | eine .NET-Installation ist **nicht** nötig |
+
+**Welche Adresse?** Das hängt davon ab, wo Ihre AGIL-Zeit-Datenbank liegt:
+
+- **Datenbank bei AGIL Software:** Sie nutzen die gemeinsame AGIL Zeit API von
+  AGIL Software. Ihr Schlüssel führt automatisch zu Ihrer Datenbank. Adresse und
+  Schlüssel erhalten Sie gemeinsam von uns.
+- **Datenbank im eigenen Haus:** Die API läuft bei Ihnen, in Ihrem Netz (z. B.
+  `https://zeit-api.ihre-firma.de`). AGIL Software richtet sie mit Ihrer IT ein; die
+  Adresse nennt Ihnen Ihre IT, den Schlüssel AGIL Software.
+
+In der Anleitung steht für diese Adresse der Platzhalter `IHR-SERVER`.
 
 Prüfen Sie im Browser, ob die API erreichbar ist: `https://IHR-SERVER/healthz` muss
 `Healthy` anzeigen.
